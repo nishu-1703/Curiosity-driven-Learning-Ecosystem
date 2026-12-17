@@ -16,7 +16,7 @@ const port = Number(process.env.PORT || 3001);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataFile = path.resolve(__dirname, '../data/demo.json');
 const topicsFile = path.resolve(__dirname, '../data/topics.json');
-const authFile = path.resolve(__dirname, '../data/auth.sqlite');
+const authFile = path.resolve(process.env.AUTH_DB_PATH || path.resolve(__dirname, '../data/auth.sqlite'));
 
 app.use(express.json({ limit: '1mb' }));
 

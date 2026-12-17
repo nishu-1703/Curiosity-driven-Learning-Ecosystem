@@ -16,6 +16,17 @@ npm run dev
 - API: `http://localhost:3001`
 - Health: `http://localhost:3001/api/health`
 
+## Publish a live app
+
+Opening this GitHub repository shows its README and source files; pushing code to GitHub does not run or host the application. To publish the full app, deploy the repository as a Render Blueprint:
+
+1. Sign in to Render and choose **New → Blueprint**.
+2. Connect `nishu-1703/Curiosity-driven-Learning-Ecosystem` and deploy the `render.yaml` Blueprint.
+3. Enter your own `HINDSIGHT_API_KEY` and `GROQ_API_KEY` in the Render service's environment settings. Never commit these credentials.
+4. Wait for the deployment health check to pass, then open the `onrender.com` URL shown by Render. That URL serves the CuriousMind landing page and API from the same app.
+
+The Blueprint uses a paid Render web service and a persistent disk for SQLite account data. The in-memory filesystem on free instances is not suitable for preserving user accounts between deploys. The app creates its demo accounts automatically when it starts.
+
 ## Environment
 
 Copy `.env.example` to `.env` and configure:
@@ -44,7 +55,7 @@ flowchart LR
 Demo accounts use the regular email-and-password sign-in flow. The shared demo password is `CuriousMind2026!`.
 
 - Student: `aarav@demo` (age 12)
-- Student: `meera@demo` (age 15)
+- Student: `meera@demo` (age 16)
 - Tutor: `tutor@demo`
 - Parent: `parent@demo`
 
@@ -67,7 +78,7 @@ Student, parent and tutor accounts use real email/username and password authenti
 - Password recovery: `POST /api/auth/forgot-password` is a support-led prototype stub
 - All other `/api/*` routes require a valid session cookie; health and auth-entry routes are public
 - Students can access only their own profile and memory. Students under 13 must provide a parent/guardian email; their account receives a Family Code.
-- Parents link to one child with that child's Family Code and can view only that child's information.
+- Parents link children with their Family Codes and can view only their linked children's information.
 - Tutors receive a Class Code and can access only their own classes and enrolled students. Students can optionally join with a Class Code.
 - The browser checks the server session before rendering protected role routes.
 

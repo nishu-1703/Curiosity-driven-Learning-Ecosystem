@@ -7,6 +7,7 @@ import { createAuthStore } from '../src/auth-store.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataFile = path.resolve(__dirname, '../data/demo.json');
+const authFile = path.resolve(process.env.AUTH_DB_PATH || path.resolve(__dirname, '../data/auth.sqlite'));
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 
 const data = {
@@ -67,7 +68,8 @@ const data = {
 
 fs.mkdirSync(path.dirname(dataFile), { recursive: true });
 fs.writeFileSync(dataFile, JSON.stringify(data, null, 2));
-const authStore = createAuthStore(path.resolve(__dirname, '../data/auth.sqlite'));
+fs.mkdirSync(path.dirname(authFile), { recursive: true });
+const authStore = createAuthStore(authFile);
 authStore.seedDemoAccounts(data);
 authStore.close();
 
