@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rainbow",
+    "title": "How does a rainbow form?",
+    "subject": "Light and colour",
+    "keywords": ["rainbow", "light", "colour", "color", "refraction", "reflection"],
+    "kidExplanation": "Sunlight looks white, but it is made of many colours. When sunlight enters a raindrop, it bends and spreads into colours. The light reflects inside the drop, then bends again as it leaves. Violet bends most and red bends least. Lots of raindrops send these colours to your eyes, making a rainbow.",
+    "teenExplanation": "A primary rainbow forms when sunlight refracts and disperses as it enters a spherical water droplet, reflects internally once, then refracts again on exit. The refractive index varies with wavelength, so violet deviates more than red. Rays reaching the observer near 40–42 degrees from the antisolar direction appear brightest.",
+    "examples": ["A garden hose spray can make a small rainbow in sunlight.", "A glass prism separates white light into a spectrum."],
+    "activity": "With an adult, place a clear glass of water near sunlight and angle white paper to catch the coloured light. Never look directly at the Sun.",
+    "related": ["moon-phases", "lightning"],
+    "visual": "raindrop"
+  },
+  {
+    "id": "moon-phases",
+    "title": "Why does the Moon change shape?",
+    "subject": "Space",
+    "keywords": ["moon", "lunar", "phases", "orbit"],
+    "kidExplanation": "The Moon does not make its own light. Sunlight lights up half of it all the time. As the Moon travels around Earth, we see different amounts of that bright half. Those changing views are called Moon phases.",
+    "teenExplanation": "The lunar phases are changing views of the Moon's sunlit hemisphere as it orbits Earth. The phase cycle takes about 29.5 days. Earth's shadow causes a lunar eclipse, not the regular phases.",
+    "examples": ["A ball lit by a lamp shows the same changing light pattern.", "The Moon's phases repeat in a cycle we can track in a journal."],
+    "activity": "With an adult, use a lamp and a ball to model the Sun and Moon. Turn slowly and sketch the lit portion you see from one position.",
+    "related": ["rainbow", "aeroplanes"],
+    "visual": "orbit"
+  },
+  {
+    "id": "magnets",
+    "title": "Why do magnets attract?",
+    "subject": "Physics",
+    "keywords": ["magnet", "magnets", "magnetic", "attract", "pole"],
+    "kidExplanation": "A magnet has two ends called poles. Opposite poles pull toward each other, while matching poles push away. The magnetic force can act without the magnets touching. Not every metal is magnetic—iron and steel are common materials magnets attract.",
+    "teenExplanation": "Magnetic fields arise from moving electric charges and aligned electron magnetic moments. Field interactions produce attraction between opposite poles and repulsion between like poles. Ferromagnetic materials such as iron can have domains that align in an external field.",
+    "examples": ["A fridge magnet holds a note using magnetic force.", "A compass needle aligns with Earth's magnetic field."],
+    "activity": "With an adult, test a fridge magnet on safe household objects and record which materials it attracts. Keep magnets away from electronics and small children.",
+    "related": ["aeroplanes", "lightning"],
+    "visual": "field"
+  },
+  {
+    "id": "aeroplanes",
+    "title": "How do aeroplanes fly?",
+    "subject": "Engineering and physics",
+    "keywords": ["plane", "planes", "aeroplane", "airplane", "flight", "fly", "lift"],
+    "kidExplanation": "An aeroplane's engines move it forward through air. Its wings are shaped and tilted so the airflow and pressure around them create lift. Lift pushes upward, while the engines provide thrust to keep the plane moving. Pilots balance lift, weight, thrust and drag.",
+    "teenExplanation": "An aircraft flies when aerodynamic lift balances weight. Wing shape and angle of attack redirect airflow and establish a pressure distribution; the momentum change in the air also contributes to lift. Thrust counters drag. Stable flight depends on controlling these forces and moments.",
+    "examples": ["A paper glider shows how wing shape and launch speed affect flight.", "A kite uses airflow to create an upward force."],
+    "activity": "With an adult, fold two paper gliders with different wing shapes and compare their distance in a clear, open area. Never throw them near people or roads.",
+    "related": ["magnets", "moon-phases"],
+    "visual": "flight"
+  },
+  {
+    "id": "lightning",
+    "title": "Why do we see lightning before thunder?",
+    "subject": "Weather and sound",
+    "keywords": ["lightning", "thunder", "storm", "sound", "flash"],
+    "kidExplanation": "Lightning and thunder happen at almost the same time. Light travels much faster than sound, so the flash reaches us before the rumble. During a storm, go indoors and stay away from windows and water.",
+    "teenExplanation": "A lightning channel heats air rapidly, producing a pressure wave heard as thunder. The electromagnetic light from the discharge reaches an observer far sooner than the slower sound wave, so the delay can help estimate distance—but shelter is the priority.",
+    "examples": ["You see fireworks before hearing their boom from far away.", "The longer the delay between flash and thunder, the farther away the storm may be."],
+    "activity": "From indoors with an adult, count the seconds between a flash and thunder. Do not go outside to observe lightning.",
+    "related": ["rainbow", "magnets"],
+    "visual": "storm"
+  }
+]

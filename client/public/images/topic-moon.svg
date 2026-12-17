@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="night" x1="42" y1="20" x2="586" y2="414" gradientUnits="userSpaceOnUse"><stop stop-color="#252C69"/><stop offset="1" stop-color="#7566C9"/></linearGradient>
+    <linearGradient id="moon" x1="214" y1="72" x2="421" y2="316" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF7D6"/><stop offset="1" stop-color="#F4D696"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="36" fill="url(#night)"/>
+  <circle cx="317" cy="211" r="113" fill="url(#moon)"/>
+  <path d="M373 105c-56 46-78 102-66 169 10 54 42 91 91 110-24 13-51 20-81 20-107 0-194-87-194-194S210 16 317 16c37 0 72 11 101 29-19 14-34 34-45 60Z" fill="#FAF1D2" fill-opacity=".92"/>
+  <circle cx="164" cy="88" r="5" fill="#FFE3A0"/><circle cx="493" cy="103" r="4" fill="#fff"/><circle cx="483" cy="314" r="6" fill="#FFE3A0"/><circle cx="135" cy="294" r="4" fill="#fff"/>
+  <path d="m492 186 5 12 13 1-10 8 3 12-11-7-11 7 3-12-10-8 13-1 5-12Z" fill="#FFD786"/>
+  <path d="M65 357c90-43 169-65 239-65 85 0 176 29 271 86" stroke="#B6A9FF" stroke-opacity=".5" stroke-width="2"/>
+</svg>

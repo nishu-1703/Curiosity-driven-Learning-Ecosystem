@@ -1,0 +1,200 @@
+{
+  "students": [
+    {
+      "id": "student-aarav",
+      "name": "Aarav",
+      "age": 12,
+      "ageGroup": "10-13",
+      "classId": "class-spark"
+    },
+    {
+      "id": "student-meera",
+      "name": "Meera",
+      "age": 16,
+      "ageGroup": "14-18",
+      "classId": "class-spark"
+    },
+    {
+      "id": "student-isha",
+      "name": "Isha",
+      "age": 11,
+      "ageGroup": "10-13",
+      "classId": "class-spark"
+    },
+    {
+      "id": "student-vihaan",
+      "name": "Vihaan",
+      "age": 14,
+      "ageGroup": "14-18",
+      "classId": "class-spark"
+    },
+    {
+      "id": "student-anaya",
+      "name": "Anaya",
+      "age": 13,
+      "ageGroup": "10-13",
+      "classId": "class-spark"
+    },
+    {
+      "id": "student-ryan",
+      "name": "Ryan",
+      "age": 16,
+      "ageGroup": "14-18",
+      "classId": "class-spark"
+    }
+  ],
+  "teacher": {
+    "id": "teacher-kiran",
+    "name": "Kiran",
+    "classIds": [
+      "class-spark"
+    ]
+  },
+  "parent": {
+    "id": "parent-neha",
+    "name": "Neha",
+    "childId": "student-aarav",
+    "childIds": [
+      "student-aarav",
+      "student-meera"
+    ]
+  },
+  "classes": [
+    {
+      "id": "class-spark",
+      "name": "Spark Class",
+      "teacherId": "teacher-kiran"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-rainbow",
+      "classId": "class-spark",
+      "title": "Rainbow investigation",
+      "topic": "Rainbow formation",
+      "instructions": "Observe light in water and submit one example from home.",
+      "deadline": "2026-12-21"
+    },
+    {
+      "id": "assignment-moon",
+      "classId": "class-spark",
+      "title": "Moon journal",
+      "topic": "Moon phases",
+      "instructions": "Sketch the Moon and describe what you notice over three evenings.",
+      "deadline": "2026-12-24"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "submission-student-aarav-assignment-moon",
+      "assignmentId": "assignment-moon",
+      "studentId": "student-aarav",
+      "text": "I noticed the Moon looked like a curved slice on the first night and brighter on the next night.",
+      "submittedAt": "2026-12-16T10:00:00Z",
+      "status": "submitted",
+      "feedback": ""
+    },
+    {
+      "id": "submission-student-meera-assignment-rainbow",
+      "assignmentId": "assignment-rainbow",
+      "studentId": "student-meera",
+      "text": "Sunlight refracts as it enters a water droplet, disperses, reflects internally and refracts again as it exits.",
+      "submittedAt": "2026-12-16T11:00:00Z",
+      "status": "reviewed",
+      "feedback": "Clear explanation. Add a labelled diagram showing how the colours separate."
+    }
+  ],
+  "progress": {
+    "student-aarav": {
+      "topics": [
+        "Rainbow formation",
+        "Moon phases",
+        "How does a rainbow form?"
+      ],
+      "activities": [
+        {
+          "activity": "Moon shadow sketch",
+          "topic": "Moon phases",
+          "date": "2026-12-14T10:00:00Z"
+        }
+      ],
+      "quizResults": [
+        {
+          "topic": "Rainbow formation",
+          "score": 2,
+          "misconceptions": [
+            "reflection vs refraction"
+          ],
+          "date": "2026-12-16T10:00:00Z"
+        }
+      ],
+      "assignmentsSubmitted": 1,
+      "questionsAsked": [
+        {
+          "question": "How does a rainbow form?",
+          "topic": "How does a rainbow form?",
+          "date": "2026-12-17T11:21:57.577Z"
+        },
+        {
+          "question": "How does a rainbow form?",
+          "topic": "How does a rainbow form?",
+          "date": "2026-12-17T11:23:06.294Z"
+        }
+      ]
+    },
+    "student-meera": {
+      "topics": [
+        "Magnets",
+        "Moon phases"
+      ],
+      "activities": [
+        {
+          "activity": "Magnet field sketch",
+          "topic": "Magnets",
+          "date": "2026-12-15T10:00:00Z"
+        }
+      ],
+      "quizResults": [
+        {
+          "topic": "Magnets",
+          "score": 4,
+          "misconceptions": [],
+          "date": "2026-12-16T10:00:00Z"
+        }
+      ]
+    }
+  },
+  "cache": {
+    "teacher": {
+      "class-spark": {
+        "text": "Aarav would benefit from revisiting reflection versus refraction. The class connects light and colour best through hands-on observations. Suggested next topic: Moon phases.",
+        "studentsNeedingSupport": [
+          "Aarav: reflection and refraction"
+        ],
+        "commonMisconceptions": [
+          "Reflection vs refraction"
+        ],
+        "suggestedTopics": [
+          "Light and colour",
+          "Moon phases"
+        ]
+      }
+    },
+    "parent": {
+      "student-aarav": {
+        "text": "Aarav explored light and rainbows this week and is gaining confidence. He is practising the difference between reflection and refraction. A gentle offline rainbow activity is a good next step.",
+        "topicsLearned": [
+          "Rainbow formation",
+          "Moon phases"
+        ],
+        "activitiesCompleted": [
+          "Moon shadow sketch"
+        ],
+        "assignmentsSubmitted": 1,
+        "participation": "Curious and consistent",
+        "progress": "Growing understanding",
+        "suggestedActivity": "Make a rainbow in sunlight with a glass of water and white paper."
+      }
+    }
+  }
+}

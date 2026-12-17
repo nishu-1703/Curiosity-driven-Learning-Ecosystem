@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="field" x1="64" y1="17" x2="583" y2="395" gradientUnits="userSpaceOnUse"><stop stop-color="#E8F4FF"/><stop offset="1" stop-color="#E6E7FF"/></linearGradient>
+    <linearGradient id="magnet" x1="201" y1="91" x2="437" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#6A83EC"/><stop offset="1" stop-color="#435BC1"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="36" fill="url(#field)"/>
+  <path d="M170 112v119a150 150 0 0 0 300 0V112h-79v119a71 71 0 0 1-142 0V112h-79Z" fill="url(#magnet)"/>
+  <path d="M170 112h79v71h-79zM391 112h79v71h-79z" fill="#F7FAFF"/>
+  <path d="M209 73V38M249 71V30M389 70V31M430 74V38" stroke="#F28C83" stroke-width="7" stroke-linecap="round"/>
+  <path d="M146 271c36 50 89 76 162 76M494 271c-36 50-89 76-162 76" stroke="#9A8BE8" stroke-width="3" stroke-dasharray="8 12"/>
+  <circle cx="114" cy="124" r="5" fill="#EE9E74"/><circle cx="523" cy="132" r="5" fill="#EE9E74"/><circle cx="115" cy="314" r="4" fill="#667FE1"/><circle cx="529" cy="311" r="4" fill="#667FE1"/>
+</svg>

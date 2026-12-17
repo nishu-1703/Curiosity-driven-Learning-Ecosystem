@@ -1,0 +1,2 @@
+student-curiosity.jpg is served from the Unsplash image CDN and used under the Unsplash License: https://unsplash.com/license
+The portal illustrations are original CuriousMind SVG artwork.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="garden" x1="68" y1="18" x2="410" y2="292" gradientUnits="userSpaceOnUse"><stop stop-color="#E5F8F3"/><stop offset="1" stop-color="#C9EEE5"/></linearGradient>
+    <linearGradient id="adult" x1="147" y1="150" x2="328" y2="298" gradientUnits="userSpaceOnUse"><stop stop-color="#42BCA5"/><stop offset="1" stop-color="#248D82"/></linearGradient>
+    <linearGradient id="leaf" x1="344" y1="50" x2="401" y2="119" gradientUnits="userSpaceOnUse"><stop stop-color="#A5E4B7"/><stop offset="1" stop-color="#56B991"/></linearGradient>
+  </defs>
+  <ellipse cx="240" cy="271" rx="157" ry="18" fill="#268D7F" fill-opacity=".12"/>
+  <circle cx="371" cy="84" r="37" fill="url(#leaf)"/>
+  <path d="M369 101c-3-27 4-44 24-54M372 91c-18-15-30-15-42-8M378 103c13-19 25-26 39-25" stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="105" cy="79" r="5" fill="#42A894"/><circle cx="390" cy="173" r="4" fill="#42A894"/>
+  <path d="M93 237c17-17 26-38 27-65M91 240c18-9 35-10 50-4M386 237c-16-18-24-36-25-57" stroke="#52B49E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 160c-33 20-49 48-53 91h251c-5-47-21-76-54-94l-62 19-82-16Z" fill="url(#adult)"/>
+  <path d="M207 163c9 20 21 31 37 31 17 0 29-11 38-31l-26-23h-26l-23 23Z" fill="#D99D7C"/>
+  <path d="M197 104c0-38 17-58 47-58 31 0 49 22 49 59 0 41-17 66-49 66-31 0-47-25-47-67Z" fill="#E8B393"/>
+  <path d="M195 111c-7-52 13-84 51-84 33 0 53 24 52 63-19-5-35-16-45-32-12 22-34 36-58 38Z" fill="#423538"/>
+  <path d="M211 111c5-4 10-4 15 0M251 111c5-4 10-4 15 0" stroke="#493A4E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M229 136c8 7 17 7 25 0" stroke="#C56D6D" stroke-width="3" stroke-linecap="round"/>
+  <path d="m146 209 46-22 34 88h-75l-5-66ZM290 188l42 21-4 66h-76l38-87Z" fill="#7BD0B7"/>
+  <path d="M214 198h55l13 77h-81l13-77Z" fill="#F6FFF8"/>
+  <path d="M215 211c12 6 25 6 39 0M215 225c12 6 25 6 39 0M215 239c12 6 25 6 39 0" stroke="#9BCBBE" stroke-width="3" stroke-linecap="round"/>
+</svg>

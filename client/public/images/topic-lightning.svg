@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="storm" x1="71" y1="13" x2="566" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#29325F"/><stop offset="1" stop-color="#575BA3"/></linearGradient>
+    <linearGradient id="bolt" x1="264" y1="132" x2="382" y2="322" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE889"/><stop offset="1" stop-color="#FFB85E"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="36" fill="url(#storm)"/>
+  <path d="M184 208c-36 0-65-25-65-57 0-30 27-54 62-57 18-51 69-87 130-87 72 0 131 49 139 111 42 4 74 31 74 65 0 37-37 66-83 66H184v-41Z" fill="#AEB8E6" fill-opacity=".92"/>
+  <path d="m330 164-79 113h59l-15 96 111-143h-63l24-66h-37Z" fill="url(#bolt)" stroke="#FFF4BF" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m134 294 7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2 7-16ZM499 273l6 13 14 1-11 9 3 14-12-7-12 7 3-14-11-9 14-1 6-13Z" fill="#FFD982"/>
+  <path d="M178 356c32-12 63-12 95 0M411 356c21-9 42-9 63 0" stroke="#929FE1" stroke-width="3" stroke-linecap="round"/>
+</svg>
