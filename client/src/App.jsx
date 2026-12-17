@@ -1,4 +1,4 @@
-import { BrowserRouter, NavLink, Navigate, Route, Routes, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { BrowserRouter, HashRouter, NavLink, Navigate, Route, Routes, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { motion, MotionConfig } from 'framer-motion';
 import {
   ArrowRight, ArrowUpRight, BookOpen, Brain, BrainCircuit, Check, Compass,
@@ -22,12 +22,15 @@ const stagger = {
   visible: { transition: { staggerChildren: 0.12 } }
 };
 
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`;
+const AppRouter = import.meta.env.BASE_URL === '/' ? BrowserRouter : HashRouter;
+
 const topicArt = {
-  rainbow: ['/images/topic-rainbow.svg', 'Illustration of sunlight separating into a rainbow inside a raindrop'],
-  'moon-phases': ['/images/topic-moon.svg', 'Illustration of the Moon moving through its phases'],
-  magnets: ['/images/topic-magnets.svg', 'Illustration of a horseshoe magnet and magnetic field'],
-  aeroplanes: ['/images/topic-aeroplanes.svg', 'Illustration of an aeroplane in flight'],
-  lightning: ['/images/topic-lightning.svg', 'Illustration of a lightning bolt beneath a storm cloud']
+  rainbow: [publicAsset('images/topic-rainbow.svg'), 'Illustration of sunlight separating into a rainbow inside a raindrop'],
+  'moon-phases': [publicAsset('images/topic-moon.svg'), 'Illustration of the Moon moving through its phases'],
+  magnets: [publicAsset('images/topic-magnets.svg'), 'Illustration of a horseshoe magnet and magnetic field'],
+  aeroplanes: [publicAsset('images/topic-aeroplanes.svg'), 'Illustration of an aeroplane in flight'],
+  lightning: [publicAsset('images/topic-lightning.svg'), 'Illustration of a lightning bolt beneath a storm cloud']
 };
 
 function TopicArtwork({ topicId, className = '' }) {
@@ -54,6 +57,7 @@ function Header() {
   const [open, setOpen] = useState(false);
   const [user, setUser] = useState(null);
   useEffect(() => {
+    if (import.meta.env.BASE_URL !== '/') return;
     let active = true;
     fetch('/api/me', { credentials: 'same-origin' })
       .then((response) => response.ok ? response.json() : null)
@@ -152,7 +156,7 @@ function Landing() {
             </motion.div>
             <motion.div initial={{ opacity: 0, scale: 0.96, y: 20 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.18, ease: [0.2, 0.75, 0.25, 1] }} className="relative mx-auto w-full max-w-[490px] lg:mr-4">
               <div className="hero-photo-frame">
-                <img className="hero-photo" src="/images/student-curiosity.jpg" alt="A student leaning into a question while learning with a notebook" />
+                <img className="hero-photo" src={publicAsset('images/student-curiosity.jpg')} alt="A student leaning into a question while learning with a notebook" />
                 <div className="absolute inset-x-3 bottom-3 rounded-2xl bg-gradient-to-t from-ink-900/65 via-ink-900/10 to-transparent p-5 pt-20 text-white sm:inset-x-5 sm:bottom-5 sm:rounded-[1.35rem]">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/75">A question can take you anywhere</p>
                   <p className="mt-1 font-display text-2xl font-semibold">Start with what you wonder.</p>
@@ -228,9 +232,9 @@ function Landing() {
             </motion.div>
             <div className="grid gap-4 sm:grid-cols-3">
               {[
-                { image: '/images/portal-student.svg', title: 'Student', summary: 'Discover a world of questions.', tint: 'bg-brand-50', benefits: ['Story-led lessons', 'Safe activities', 'Learning at your pace'] },
-                { image: '/images/portal-parent.svg', title: 'Parent', summary: 'Follow the learning journey.', tint: 'bg-calm-100', benefits: ['Weekly progress reports', 'Linked-child insights', 'No rankings'] },
-                { image: '/images/portal-tutor.svg', title: 'Tutor', summary: 'Guide a curious class.', tint: 'bg-indigo-50', benefits: ['Class insights', 'Assignments and feedback', 'Share learning materials'] }
+                { image: publicAsset('images/portal-student.svg'), title: 'Student', summary: 'Discover a world of questions.', tint: 'bg-brand-50', benefits: ['Story-led lessons', 'Safe activities', 'Learning at your pace'] },
+                { image: publicAsset('images/portal-parent.svg'), title: 'Parent', summary: 'Follow the learning journey.', tint: 'bg-calm-100', benefits: ['Weekly progress reports', 'Linked-child insights', 'No rankings'] },
+                { image: publicAsset('images/portal-tutor.svg'), title: 'Tutor', summary: 'Guide a curious class.', tint: 'bg-indigo-50', benefits: ['Class insights', 'Assignments and feedback', 'Share learning materials'] }
               ].map(({ image, title, summary, tint, benefits }, index) => (
                 <motion.button key={title} type="button" onClick={() => navigate('/login')} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }} whileHover={{ y: -5 }} whileTap={{ scale: 0.99 }} className="role-card overflow-hidden rounded-3xl border border-ink-100/70 bg-white text-left shadow-card">
                   <div className={`${tint} px-2 pt-2`}><img src={image} alt={`${title} learning illustration`} className="role-art" /></div>
@@ -329,9 +333,9 @@ function Login() {
   const [forgotOpen, setForgotOpen] = useState(false);
 
   const portals = [
-    { role: 'student', title: 'Student', description: 'Bring your questions. Find a new way to understand the world.', image: '/images/portal-student.svg', accent: 'border-brand-200 bg-brand-50 text-brand-700', icon: Sparkles, demo: 'aarav@demo', demoName: 'Aarav', secondaryDemo: 'meera@demo' },
-    { role: 'parent', title: 'Parent', description: 'See the curiosity, effort and progress behind each week of learning.', image: '/images/portal-parent.svg', accent: 'border-calm-300 bg-calm-100 text-calm-500', icon: HeartHandshake, demo: 'parent@demo', demoName: 'Neha' },
-    { role: 'tutor', title: 'Tutor', description: 'Support your class with assignments and thoughtful learning insights.', image: '/images/portal-tutor.svg', accent: 'border-indigo-200 bg-indigo-50 text-indigo-700', icon: GraduationCap, demo: 'tutor@demo', demoName: 'Kiran' }
+    { role: 'student', title: 'Student', description: 'Bring your questions. Find a new way to understand the world.', image: publicAsset('images/portal-student.svg'), accent: 'border-brand-200 bg-brand-50 text-brand-700', icon: Sparkles, demo: 'aarav@demo', demoName: 'Aarav', secondaryDemo: 'meera@demo' },
+    { role: 'parent', title: 'Parent', description: 'See the curiosity, effort and progress behind each week of learning.', image: publicAsset('images/portal-parent.svg'), accent: 'border-calm-300 bg-calm-100 text-calm-500', icon: HeartHandshake, demo: 'parent@demo', demoName: 'Neha' },
+    { role: 'tutor', title: 'Tutor', description: 'Support your class with assignments and thoughtful learning insights.', image: publicAsset('images/portal-tutor.svg'), accent: 'border-indigo-200 bg-indigo-50 text-indigo-700', icon: GraduationCap, demo: 'tutor@demo', demoName: 'Kiran' }
   ];
 
   const selectPortal = (role, nextMode) => {
@@ -1665,13 +1669,15 @@ function SessionExpiryHandler() {
 
 export default function App() {
   const [health, setHealth] = useState(null);
+  const isStaticPreview = import.meta.env.BASE_URL !== '/';
   useEffect(() => {
+    if (isStaticPreview) return;
     fetch('/api/health').then((response) => response.json()).then(setHealth).catch(() => setHealth({ status: 'degraded' }));
-  }, []);
+  }, [isStaticPreview]);
 
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <AppRouter>
         <SessionExpiryHandler />
         <Routes>
           <Route path="/" element={<Landing />} />
@@ -1690,10 +1696,12 @@ export default function App() {
           <Route path="/parent" element={<ProtectedRole role="parent"><ParentDashboard /></ProtectedRole>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-        {health && health.status !== 'ok' && (
-          <div className="fixed bottom-3 right-3 z-50 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-700">Demo mode · live services unavailable</div>
+        {(isStaticPreview || (health && health.status !== 'ok')) && (
+          <div className="fixed bottom-3 right-3 z-50 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-700">
+            {isStaticPreview ? 'Frontend preview · backend not deployed yet' : 'Demo mode · live services unavailable'}
+          </div>
         )}
-      </BrowserRouter>
+      </AppRouter>
     </MotionConfig>
   );
 }

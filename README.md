@@ -16,16 +16,15 @@ npm run dev
 - API: `http://localhost:3001`
 - Health: `http://localhost:3001/api/health`
 
-## Publish a live app
+## Publish the frontend on GitHub Pages
 
-Opening this GitHub repository shows its README and source files; pushing code to GitHub does not run or host the application. To publish the full app, deploy the repository as a Render Blueprint:
+The GitHub Actions workflow builds and deploys the Vite frontend from `client/` to GitHub Pages whenever code is pushed to `main`.
 
-1. Sign in to Render and choose **New → Blueprint**.
-2. Connect `nishu-1703/Curiosity-driven-Learning-Ecosystem` and deploy the `render.yaml` Blueprint.
-3. Enter your own `HINDSIGHT_API_KEY` and `GROQ_API_KEY` in the Render service's environment settings. Never commit these credentials.
-4. Wait for the deployment health check to pass, then open the `onrender.com` URL shown by Render. That URL serves the CuriousMind landing page and API from the same app.
+1. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. This replaces the automatic Jekyll build, which is not used by this project.
+2. Push to `main` or manually run **Deploy frontend to GitHub Pages** from the Actions tab.
+3. Open `https://nishu-1703.github.io/Curiosity-driven-Learning-Ecosystem/` after the Pages deployment completes.
 
-The Blueprint uses a paid Render web service and a persistent disk for SQLite account data. The in-memory filesystem on free instances is not suitable for preserving user accounts between deploys. The app creates its demo accounts automatically when it starts.
+This first deployment is a frontend preview. Sign-in, registration, dashboards and Hindsight features require the API backend and will not work until the backend is deployed separately. The full-stack Render Blueprint is in `render.yaml`; the backend can be connected later.
 
 ## Environment
 
